@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | ORCHIDEAS secure-by-construction design framework for Agentic AI |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -121,7 +121,7 @@ No affiliation, endorsement, certification, or sponsorship by the maintainers of
 
 **Use in this mapping.** The ideas and framework name can be referenced and attributed, but the article text, diagrams, tables, and expressive descriptions should not be copied. The Proof Protocol mapping should remain independently authored.
 
-This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 10. References
 
@@ -135,4 +135,4 @@ Each release SHOULD be anchored with a dated identifier and, where available, a 
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
