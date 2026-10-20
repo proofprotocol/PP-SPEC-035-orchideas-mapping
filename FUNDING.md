@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-035: Proof of Efficacy Mapping to ORCHIDEAS
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
