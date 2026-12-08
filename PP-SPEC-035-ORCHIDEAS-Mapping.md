@@ -1,11 +1,14 @@
 # PP-SPEC-035: Proof of Efficacy Mapping to ORCHIDEAS
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | ORCHIDEAS secure-by-construction design framework for Agentic AI |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -121,7 +124,7 @@ No affiliation, endorsement, certification, or sponsorship by the maintainers of
 
 **Use in this mapping.** The ideas and framework name can be referenced and attributed, but the article text, diagrams, tables, and expressive descriptions should not be copied. The Proof Protocol mapping should remain independently authored.
 
-This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This license determination applies to the referenced upstream material, not to this Proof Protocol mapping specification. This mapping remains licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 10. References
 
